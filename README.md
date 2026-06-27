@@ -10,30 +10,30 @@ This project supports **United Nations Sustainable Development Goal (SDG) 3: Goo
 
 ## 🚀 Features
 
-- ❤️ Heart Rate Monitoring
-- 🫁 SpO₂ (Blood Oxygen) Analysis
-- 🌡 Temperature Monitoring
-- 📊 Health Risk Prediction (Low / Medium / High)
-- 🤖 AI-generated Health Insights using Google Gemini
-- 💡 Personalized Health Recommendations
-- 🚨 Emergency Alert for Low Oxygen Levels
-- 📈 Sample Health Trend Visualization
-- 🌍 Supports SDG 3: Good Health and Well-Being
+* ❤️ Heart Rate Monitoring
+* 🫁 SpO₂ (Blood Oxygen) Analysis
+* 🌡 Temperature Monitoring
+* 📊 Health Risk Prediction (Low / Medium / High)
+* 🤖 AI-generated Health Insights using Google Gemini
+* 💡 Personalized Health Recommendations
+* 🚨 Emergency Alert for Low Oxygen Levels
+* 📈 Sample Health Trend Visualization
+* 🌍 Supports SDG 3: Good Health and Well-Being
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Python
-- Streamlit
-- Pandas
-- Google Generative AI (Gemini API)
+* Python
+* Streamlit
+* Pandas
+* Google Generative AI (Gemini API)
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 MediAlert-AI/
 │
 ├── app.py
@@ -68,11 +68,40 @@ cd MediAlert-AI
 pip install -r requirements.txt
 ```
 
-### 4. Run the application
+### 4. Configure the Gemini API Key
+
+#### Windows (PowerShell)
+
+```powershell
+$env:GEMINI_API_KEY="YOUR_GEMINI_API_KEY"
+```
+
+### 5. Run the application
 
 ```bash
 streamlit run app.py
 ```
+
+---
+
+## 🤖 AI Integration
+
+This project integrates **Google Gemini AI** to generate intelligent health insights based on the user's health parameters.
+
+The AI provides:
+
+* Personalized health analysis
+* Possible health concerns
+* Preventive healthcare suggestions
+* Health recommendations based on risk level
+
+---
+
+## 🔑 API Key Setup
+
+For security reasons, the **Google Gemini API key is not included** in this repository.
+
+To use the AI features, generate your own Gemini API key from **Google AI Studio** and configure it as an environment variable before running the application.
 
 ---
 
@@ -81,23 +110,24 @@ streamlit run app.py
 Add screenshots of your application inside the `screenshots` folder.
 
 Suggested screenshots:
-- Home Page
-- Low Risk Prediction
-- Medium Risk Prediction
-- High Risk Prediction
-- AI Health Insights
+
+* Home Page
+* Low Risk Prediction
+* Medium Risk Prediction
+* High Risk Prediction
+* AI Health Insights
 
 ---
 
 ## 🔮 Future Enhancements
 
-- ESP32 & IoT Sensor Integration
-- Real-Time Health Monitoring
-- Firebase Database Integration
-- Doctor Dashboard
-- PDF Health Report Generation
-- Email & SMS Alerts
-- Wearable Device Support
+* ESP32 & IoT Sensor Integration
+* Real-Time Health Monitoring
+* Firebase Database Integration
+* Doctor Dashboard
+* PDF Health Report Generation
+* Email & SMS Alerts
+* Wearable Device Support
 
 ---
 
@@ -115,12 +145,6 @@ Promoting preventive healthcare through AI-powered health monitoring and early r
 
 **Sakshi Patil**
 
-Second Year B.Tech (EXTC)
+B.Tech (EXTC)
 
 Veermata Jijabai Technological Institute (VJTI), Mumbai
-
----
-
-## ⭐ Show Your Support
-
-If you found this project helpful, please consider giving it a ⭐ on GitHub!
